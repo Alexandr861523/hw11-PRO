@@ -3,25 +3,6 @@ body {
     text-align: center;
 }
 
-table {
-    border-collapse: collapse;
-    margin: 20px auto;
-}
-
-td {
-    border: 1px solid #444;
-    width: 50px;
-    height: 40px;
-    text-align: center;
-    font-weight: bold;
-}
-
-td:first-child,
-tr:first-child td {
-    background-color: #46A358;
-    color: rgb(239, 233, 233);
-}
-
-td:hover {
-    background-color: #ddd;
+.colored {
+    color: rgb(217, 17, 17);
 }

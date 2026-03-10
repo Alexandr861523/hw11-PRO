@@ -1,26 +1,6 @@
-const container = document.getElementById("table-container");
-const table = document.createElement("table");
+const button = document.getElementById("btn");
+const text = document.getElementById("text");
 
-for (let i = 0; i <= 10; i++) {
-    const row = document.createElement("tr");
-
-    for (let j = 0; j <= 10; j++) {
-        const cell = document.createElement("td");
-
-        if (i === 0 && j === 0) {
-            cell.textContent = 0;
-        } else if (i === 0) {
-            cell.textContent = j;
-        } else if (j === 0) {
-            cell.textContent = i;
-        } else {
-            cell.textContent = i * j;
-        }
-
-        row.appendChild(cell);
-    }
-
-    table.appendChild(row);
-}
-
-container.appendChild(table);
+button.addEventListener("click", function () {
+    text.classList.toggle("colored");
+});
