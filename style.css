@@ -19,7 +19,7 @@ td {
 td:first-child,
 tr:first-child td {
     background-color: #46A358;
-    color: white;
+    color: rgb(239, 233, 233);
 }
 
 td:hover {
